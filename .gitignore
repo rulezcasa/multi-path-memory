@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
+
+# Local notes
+build.md
+claude.md
+CLAUDE.md
